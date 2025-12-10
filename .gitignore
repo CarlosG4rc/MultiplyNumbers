@@ -1,0 +1,65 @@
+# Crear .gitignore en la raíz del proyecto
+cat > ~/osb-java-project/.gitignore << 'EOF'
+# Compiled class files
+*.class
+build/
+bin/
+target/
+out/
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+
+# Log files
+*.log
+logs/
+
+# Maven
+dependency-reduced-pom.xml
+maven-*.xml
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# System
+*.swp
+*.swo
+*~
+
+# Temp files
+tmp/
+temp/
+
+# Test coverage
+coverage/
+*.gcda
+*.gcno
+
+# OSB specific
+.sar
+.config
+EOF
